@@ -15,7 +15,7 @@ export class CartRepository {
     await this.collection().updateOne(
       { userId: cart.userId },
       { $set: cart },
-      { upsert: true } // Crea el carrito si no existe, o lo actualiza si ya existe
+      { upsert: true }
     );
     return cart;
   }
