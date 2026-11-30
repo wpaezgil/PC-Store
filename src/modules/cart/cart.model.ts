@@ -11,7 +11,7 @@ export interface CartItem {
 
 export interface Cart {
   _id?: ObjectId;
-  userId: string; // Identificador del cliente o sesión (ej. "cliente-1")
+  userId: string;
   items: CartItem[];
   total: number;
   updatedAt: Date;
